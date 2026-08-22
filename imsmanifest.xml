@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="eXe-MANIFEST-20260822114636NTXCAU"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:imsmd="http://www.imsglobal.org/xsd/imsmd_v1p2">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <adlcp:location>imslrm.xml</adlcp:location>
+  </metadata>
+  <organizations default="eXe-20260822114636NTXCAU">
+    <organization identifier="eXe-20260822114636NTXCAU" structure="hierarchical">
+      <title>DIBUJO TÉCNICO I - MAQUINAS</title>
+      <item identifier="ITEM-16b5870a-e279-4ff1-b640-a8b7d91e878f" identifierref="RES-16b5870a-e279-4ff1-b640-a8b7d91e878f" isvisible="true">
+        <title>IMPORTANCIA DEL DIBUJO
+TÉCNICO EN LA ARMADA BOLIVIANA</title>
+        <item identifier="ITEM-page-mt4hvlwr-m787u7pps" identifierref="RES-page-mt4hvlwr-m787u7pps" isvisible="true">
+          <title>Importancia</title>
+        </item>
+        <item identifier="ITEM-page-mt4hvxax-xcbgvyvr8" identifierref="RES-page-mt4hvxax-xcbgvyvr8" isvisible="true">
+          <title>Aplicaciones del Dibujo Técnico en la Armada Boliviana</title>
+        </item>
+        <item identifier="ITEM-page-mt4hw9k5-s8yhbuq76" identifierref="RES-page-mt4hw9k5-s8yhbuq76" isvisible="true">
+          <title>Competencias que Desarrolla en los Cadetes</title>
+        </item>
+      </item>
+      <item identifier="ITEM-page-mt4iq7nw-nx1vicedo" identifierref="RES-page-mt4iq7nw-nx1vicedo" isvisible="true">
+        <title>1. DIBUJO TÉCNICO</title>
+      </item>
+      <item identifier="ITEM-page-mt4jr9kn-2njxqdboi" identifierref="RES-page-mt4jr9kn-2njxqdboi" isvisible="true">
+        <title>2. CARACTERÍSTICAS</title>
+        <item identifier="ITEM-page-mt4jsd1g-q07t3itkt" identifierref="RES-page-mt4jsd1g-q07t3itkt" isvisible="true">
+          <title>2.1. Formas de Expresión</title>
+        </item>
+        <item identifier="ITEM-page-mt4jt484-m4buaph3c" identifierref="RES-page-mt4jt484-m4buaph3c" isvisible="true">
+          <title>2.2. Medios y Soportes</title>
+        </item>
+        <item identifier="ITEM-page-mt4ju1ok-blj4f44as" identifierref="RES-page-mt4ju1ok-blj4f44as" isvisible="true">
+          <title>2.3. Útiles e Instrumentos</title>
+        </item>
+      </item>
+      <item identifier="ITEM-page-mt4jwj83-y0qhekmcl" identifierref="RES-page-mt4jwj83-y0qhekmcl" isvisible="true">
+        <title>3. NORMAS INTERNACIONALES DEL DIBUJO TÉCNICO</title>
+        <item identifier="ITEM-page-mt4l13o1-nvb182tmi" identifierref="RES-page-mt4l13o1-nvb182tmi" isvisible="true">
+          <title>3.1. Normas ISO</title>
+        </item>
+        <item identifier="ITEM-page-mt4l1wau-au8vjpusi" identifierref="RES-page-mt4l1wau-au8vjpusi" isvisible="true">
+          <title>3.2. Normas DIN </title>
+        </item>
+        <item identifier="ITEM-page-mt4l25n2-307eqg57p" identifierref="RES-page-mt4l25n2-307eqg57p" isvisible="true">
+          <title>3.3. Tamaño de Hojas Según Normas DIN</title>
+        </item>
+        <item identifier="ITEM-page-mt4w1x09-1mnu4cfjc" identifierref="RES-page-mt4w1x09-1mnu4cfjc" isvisible="true">
+          <title>Actividad Evaluativa</title>
+        </item>
+      </item>
+      <item identifier="ITEM-page-mt4n0gt4-gt8o7nua7" identifierref="RES-page-mt4n0gt4-gt8o7nua7" isvisible="true">
+        <title>4. MANEJO DE INSTRUMENTOS DE DIBUJO, CONSTRUCCIONES GEOMÉTRICAS</title>
+        <item identifier="ITEM-page-mt4n3dkw-w7vp9q8be" identifierref="RES-page-mt4n3dkw-w7vp9q8be" isvisible="true">
+          <title>4.1. La Escuadra y el Cartabón</title>
+        </item>
+        <item identifier="ITEM-page-mt4n3u4m-dx8c4893q" identifierref="RES-page-mt4n3u4m-dx8c4893q" isvisible="true">
+          <title>4.2. La Regla Graduada</title>
+        </item>
+        <item identifier="ITEM-page-mt4n43pj-kt7nna7fu" identifierref="RES-page-mt4n43pj-kt7nna7fu" isvisible="true">
+          <title>4.3. Transportador de Angulo</title>
+        </item>
+        <item identifier="ITEM-page-mt4n4hqe-nwh26lfoa" identifierref="RES-page-mt4n4hqe-nwh26lfoa" isvisible="true">
+          <title>4.4. El Compa</title>
+        </item>
+        <item identifier="ITEM-page-mt4uyqgz-axs6v64co" identifierref="RES-page-mt4uyqgz-axs6v64co" isvisible="true">
+          <title>Actividad Práctica</title>
+        </item>
+      </item>
+      <item identifier="ITEM-page-mt4nsrct-lwawsbeu8" identifierref="RES-page-mt4nsrct-lwawsbeu8" isvisible="true">
+        <title>5. CONCLUSIÓN</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES-16b5870a-e279-4ff1-b640-a8b7d91e878f" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="index.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mt4hvlwr-m787u7pps" type="webcontent" adlcp:scormtype="sco" href="html/importancia.html">
+      <file href="html/importancia.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mt4hvxax-xcbgvyvr8" type="webcontent" adlcp:scormtype="sco" href="html/aplicaciones-del-dibujo-tecnico-en-la-armada-boliv.html">
+      <file href="html/aplicaciones-del-dibujo-tecnico-en-la-armada-boliv.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mt4hw9k5-s8yhbuq76" type="webcontent" adlcp:scormtype="sco" href="html/competencias-que-desarrolla-en-los-cadetes.html">
+      <file href="html/competencias-que-desarrolla-en-los-cadetes.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mt4iq7nw-nx1vicedo" type="webcontent" adlcp:scormtype="sco" href="html/1-dibujo-tecnico.html">
+      <file href="html/1-dibujo-tecnico.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mt4jr9kn-2njxqdboi" type="webcontent" adlcp:scormtype="sco" href="html/2-caracteristicas.html">
+      <file href="html/2-caracteristicas.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mt4jsd1g-q07t3itkt" type="webcontent" adlcp:scormtype="sco" href="html/21-formas-de-expresion.html">
+      <file href="html/21-formas-de-expresion.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mt4jt484-m4buaph3c" type="webcontent" adlcp:scormtype="sco" href="html/22-medios-y-soportes.html">
+      <file href="html/22-medios-y-soportes.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mt4ju1ok-blj4f44as" type="webcontent" adlcp:scormtype="sco" href="html/23-utiles-e-instrumentos.html">
+      <file href="html/23-utiles-e-instrumentos.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mt4jwj83-y0qhekmcl" type="webcontent" adlcp:scormtype="sco" href="html/3-normas-internacionales-del-dibujo-tecnico.html">
+      <file href="html/3-normas-internacionales-del-dibujo-tecnico.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mt4l13o1-nvb182tmi" type="webcontent" adlcp:scormtype="sco" href="html/31-normas-iso.html">
+      <file href="html/31-normas-iso.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mt4l1wau-au8vjpusi" type="webcontent" adlcp:scormtype="sco" href="html/32-normas-din-.html">
+      <file href="html/32-normas-din-.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mt4l25n2-307eqg57p" type="webcontent" adlcp:scormtype="sco" href="html/33-tamano-de-hojas-segun-normas-din.html">
+      <file href="html/33-tamano-de-hojas-segun-normas-din.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mt4w1x09-1mnu4cfjc" type="webcontent" adlcp:scormtype="sco" href="html/actividad-evaluativa.html">
+      <file href="html/actividad-evaluativa.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mt4n0gt4-gt8o7nua7" type="webcontent" adlcp:scormtype="sco" href="html/4-manejo-de-instrumentos-de-dibujo-construcciones-.html">
+      <file href="html/4-manejo-de-instrumentos-de-dibujo-construcciones-.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mt4n3dkw-w7vp9q8be" type="webcontent" adlcp:scormtype="sco" href="html/41-la-escuadra-y-el-cartabon.html">
+      <file href="html/41-la-escuadra-y-el-cartabon.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mt4n3u4m-dx8c4893q" type="webcontent" adlcp:scormtype="sco" href="html/42-la-regla-graduada.html">
+      <file href="html/42-la-regla-graduada.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mt4n43pj-kt7nna7fu" type="webcontent" adlcp:scormtype="sco" href="html/43-transportador-de-angulo.html">
+      <file href="html/43-transportador-de-angulo.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mt4n4hqe-nwh26lfoa" type="webcontent" adlcp:scormtype="sco" href="html/44-el-compa.html">
+      <file href="html/44-el-compa.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mt4uyqgz-axs6v64co" type="webcontent" adlcp:scormtype="sco" href="html/actividad-practica.html">
+      <file href="html/actividad-practica.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mt4nsrct-lwawsbeu8" type="webcontent" adlcp:scormtype="sco" href="html/5-conclusion.html">
+      <file href="html/5-conclusion.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="COMMON_FILES" type="webcontent" adlcp:scormtype="asset">
+      <file href="content.dtd"/>
+      <file href="content.xml"/>
+      <file href="content/css/base.css"/>
+      <file href="content/img/exe_powered_logo.png"/>
+      <file href="content/resources/1 CONCEPages.jfif"/>
+      <file href="content/resources/3.3.png"/>
+      <file href="content/resources/3_3Imagen3.png"/>
+      <file href="content/resources/4.jpg"/>
+      <file href="content/resources/ANGULO 1.png"/>
+      <file href="content/resources/ANGULO 2.png"/>
+      <file href="content/resources/COMPAS.png"/>
+      <file href="content/resources/CONCEPTO 2.png"/>
+      <file href="content/resources/CONCEPTO.png"/>
+      <file href="content/resources/CONCEPTO3.png"/>
+      <file href="content/resources/ESCUADRA1.png"/>
+      <file href="content/resources/ESCUADRA2.jpg"/>
+      <file href="content/resources/GRADUADA1.jpg"/>
+      <file href="content/resources/GRADUADA2.jpg"/>
+      <file href="content/resources/Instrumentos.png"/>
+      <file href="content/resources/Soporte.jfif"/>
+      <file href="content/resources/caracteristica.jfif"/>
+      <file href="idevices/complete/cmptbackground.png"/>
+      <file href="idevices/complete/completaIcon.png"/>
+      <file href="idevices/complete/complete.css"/>
+      <file href="idevices/complete/complete.js"/>
+      <file href="idevices/complete/exequextaudio.svg"/>
+      <file href="idevices/complete/exequextcursor.gif"/>
+      <file href="idevices/complete/exequextfull.svg"/>
+      <file href="idevices/complete/exequexthits.svg"/>
+      <file href="idevices/complete/exequextlive.png"/>
+      <file href="idevices/complete/exequextmin.svg"/>
+      <file href="idevices/complete/exequextnumber.svg"/>
+      <file href="idevices/complete/exequextreply.svg"/>
+      <file href="idevices/complete/exequextrerrors.svg"/>
+      <file href="idevices/complete/exequextscore.svg"/>
+      <file href="idevices/complete/exequextsq.svg"/>
+      <file href="idevices/complete/exequexttime.svg"/>
+      <file href="idevices/guess/adivinaHome.png"/>
+      <file href="idevices/guess/adivinaIcon.png"/>
+      <file href="idevices/guess/exequextaudio.svg"/>
+      <file href="idevices/guess/exequextcursor.gif"/>
+      <file href="idevices/guess/exequextfirstr.png"/>
+      <file href="idevices/guess/exequextfull.svg"/>
+      <file href="idevices/guess/exequexthits.svg"/>
+      <file href="idevices/guess/exequextlastr.png"/>
+      <file href="idevices/guess/exequextlive.png"/>
+      <file href="idevices/guess/exequextlost.png"/>
+      <file href="idevices/guess/exequextmin.svg"/>
+      <file href="idevices/guess/exequextmoveon.svg"/>
+      <file href="idevices/guess/exequextnextr.png"/>
+      <file href="idevices/guess/exequextnumber.svg"/>
+      <file href="idevices/guess/exequextone.svg"/>
+      <file href="idevices/guess/exequextpause.png"/>
+      <file href="idevices/guess/exequextplayvideo.png"/>
+      <file href="idevices/guess/exequextpreviousr.png"/>
+      <file href="idevices/guess/exequextreload.svg"/>
+      <file href="idevices/guess/exequextreply.svg"/>
+      <file href="idevices/guess/exequextrerrors.svg"/>
+      <file href="idevices/guess/exequextroscomin.svg"/>
+      <file href="idevices/guess/exequextscore.svg"/>
+      <file href="idevices/guess/exequextsq.svg"/>
+      <file href="idevices/guess/exequexttime.svg"/>
+      <file href="idevices/guess/exequexttwo.svg"/>
+      <file href="idevices/guess/exequextvideo.png"/>
+      <file href="idevices/guess/exequextwon.png"/>
+      <file href="idevices/guess/guess.css"/>
+      <file href="idevices/guess/guess.js"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextaudio.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextcursor.gif"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextfirstr.png"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextfull.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequexthits.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextlastr.png"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextlive.png"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextlost.png"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextmin.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextmoveon.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextnextr.png"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextnumber.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextpause.png"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextplayvideo.png"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextpreviousr.png"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextreload.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextreply.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextrerrors.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextscore.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextsq.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequexttime.svg"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextvideo.png"/>
+      <file href="idevices/quick-questions-multiple-choice/exequextwon.png"/>
+      <file href="idevices/quick-questions-multiple-choice/quick-questions-multiple-choice.css"/>
+      <file href="idevices/quick-questions-multiple-choice/quick-questions-multiple-choice.js"/>
+      <file href="idevices/quick-questions-multiple-choice/seleccionaHome.png"/>
+      <file href="idevices/quick-questions-multiple-choice/seleccionaIcon.png"/>
+      <file href="idevices/text/exequextsq.svg"/>
+      <file href="idevices/text/text.css"/>
+      <file href="idevices/text/text.html"/>
+      <file href="idevices/text/text.js"/>
+      <file href="idevices/trueorfalse/exequextfull.svg"/>
+      <file href="idevices/trueorfalse/exequexthits.svg"/>
+      <file href="idevices/trueorfalse/exequextmin.svg"/>
+      <file href="idevices/trueorfalse/exequextnumber.svg"/>
+      <file href="idevices/trueorfalse/exequextreload.svg"/>
+      <file href="idevices/trueorfalse/exequextrerrors.svg"/>
+      <file href="idevices/trueorfalse/exequextscore.svg"/>
+      <file href="idevices/trueorfalse/exequextsq.svg"/>
+      <file href="idevices/trueorfalse/exequexttime.svg"/>
+      <file href="idevices/trueorfalse/tofhidesuggestion.png"/>
+      <file href="idevices/trueorfalse/tofnext.png"/>
+      <file href="idevices/trueorfalse/tofnextd.png"/>
+      <file href="idevices/trueorfalse/tofprevious.png"/>
+      <file href="idevices/trueorfalse/tofpreviousd.png"/>
+      <file href="idevices/trueorfalse/tofshowsuggestion.png"/>
+      <file href="idevices/trueorfalse/trueorfalse.css"/>
+      <file href="idevices/trueorfalse/trueorfalse.html"/>
+      <file href="idevices/trueorfalse/trueorfalse.js"/>
+      <file href="idevices/word-search/exequextaudio.svg"/>
+      <file href="idevices/word-search/exequextcursor.gif"/>
+      <file href="idevices/word-search/exequextfull.svg"/>
+      <file href="idevices/word-search/exequexthits.svg"/>
+      <file href="idevices/word-search/exequextlive.png"/>
+      <file href="idevices/word-search/exequextlost.png"/>
+      <file href="idevices/word-search/exequextmin.svg"/>
+      <file href="idevices/word-search/exequextmoveon.svg"/>
+      <file href="idevices/word-search/exequextnumber.svg"/>
+      <file href="idevices/word-search/exequextreload.svg"/>
+      <file href="idevices/word-search/exequextreply.svg"/>
+      <file href="idevices/word-search/exequextrerrors.svg"/>
+      <file href="idevices/word-search/exequextscore.svg"/>
+      <file href="idevices/word-search/exequextsq.svg"/>
+      <file href="idevices/word-search/exequexttime.svg"/>
+      <file href="idevices/word-search/exequextwon.png"/>
+      <file href="idevices/word-search/exezoomf.png"/>
+      <file href="idevices/word-search/exezoomn.png"/>
+      <file href="idevices/word-search/mapacerrarventana.svg"/>
+      <file href="idevices/word-search/sopaHome.png"/>
+      <file href="idevices/word-search/sopaIcon.png"/>
+      <file href="idevices/word-search/sopaaudio.svg"/>
+      <file href="idevices/word-search/sopaimage.svg"/>
+      <file href="idevices/word-search/word-search.css"/>
+      <file href="idevices/word-search/word-search.js"/>
+      <file href="imslrm.xml"/>
+      <file href="libs/SCOFunctions.js"/>
+      <file href="libs/SCORM_API_wrapper.js"/>
+      <file href="libs/bootstrap/bootstrap.bundle.min.js"/>
+      <file href="libs/bootstrap/bootstrap.bundle.min.js.map"/>
+      <file href="libs/bootstrap/bootstrap.min.css"/>
+      <file href="libs/bootstrap/bootstrap.min.css.map"/>
+      <file href="libs/common.js"/>
+      <file href="libs/common_i18n.js"/>
+      <file href="libs/exe_export.js"/>
+      <file href="libs/favicon.ico"/>
+      <file href="libs/jquery-ui/jquery-ui.min.js"/>
+      <file href="libs/jquery/jquery.min.js"/>
+      <file href="libs/xapi/exe_xapi.js"/>
+      <file href="theme/config.xml"/>
+      <file href="theme/fonts/Fredoka-Bold.woff"/>
+      <file href="theme/fonts/Fredoka-Regular.woff"/>
+      <file href="theme/fonts/Fredoka-SemiBold.woff"/>
+      <file href="theme/icons/activity.svg"/>
+      <file href="theme/icons/agreement.svg"/>
+      <file href="theme/icons/alert.svg"/>
+      <file href="theme/icons/arts.svg"/>
+      <file href="theme/icons/ask.svg"/>
+      <file href="theme/icons/book.svg"/>
+      <file href="theme/icons/calculate.svg"/>
+      <file href="theme/icons/case.svg"/>
+      <file href="theme/icons/chrono.svg"/>
+      <file href="theme/icons/collaborative.svg"/>
+      <file href="theme/icons/competencies.svg"/>
+      <file href="theme/icons/diary.svg"/>
+      <file href="theme/icons/diary_alt.svg"/>
+      <file href="theme/icons/discuss.svg"/>
+      <file href="theme/icons/download.svg"/>
+      <file href="theme/icons/draw.svg"/>
+      <file href="theme/icons/english.svg"/>
+      <file href="theme/icons/experiment.svg"/>
+      <file href="theme/icons/explore.svg"/>
+      <file href="theme/icons/file.svg"/>
+      <file href="theme/icons/gallery.svg"/>
+      <file href="theme/icons/geography.svg"/>
+      <file href="theme/icons/guide.svg"/>
+      <file href="theme/icons/history.svg"/>
+      <file href="theme/icons/info.svg"/>
+      <file href="theme/icons/interactive.svg"/>
+      <file href="theme/icons/letters.svg"/>
+      <file href="theme/icons/listen.svg"/>
+      <file href="theme/icons/math.svg"/>
+      <file href="theme/icons/music.svg"/>
+      <file href="theme/icons/nature.svg"/>
+      <file href="theme/icons/objectives.svg"/>
+      <file href="theme/icons/observe.svg"/>
+      <file href="theme/icons/passport.svg"/>
+      <file href="theme/icons/perform.svg"/>
+      <file href="theme/icons/piece.svg"/>
+      <file href="theme/icons/pieces.svg"/>
+      <file href="theme/icons/play.svg"/>
+      <file href="theme/icons/present.svg"/>
+      <file href="theme/icons/reflection.svg"/>
+      <file href="theme/icons/roadmap.svg"/>
+      <file href="theme/icons/share.svg"/>
+      <file href="theme/icons/sport.svg"/>
+      <file href="theme/icons/start.svg"/>
+      <file href="theme/icons/stop.svg"/>
+      <file href="theme/icons/suitcase.svg"/>
+      <file href="theme/icons/technology.svg"/>
+      <file href="theme/icons/think.svg"/>
+      <file href="theme/icons/think_alt.svg"/>
+      <file href="theme/icons/video.svg"/>
+      <file href="theme/img/arrow.svg"/>
+      <file href="theme/img/arrow_down.svg"/>
+      <file href="theme/img/arrow_down_menu.svg"/>
+      <file href="theme/img/arrow_down_white.svg"/>
+      <file href="theme/img/back_arrow.svg"/>
+      <file href="theme/img/background.png"/>
+      <file href="theme/img/book_color.svg"/>
+      <file href="theme/img/book_white.svg"/>
+      <file href="theme/img/forward_arrow.svg"/>
+      <file href="theme/img/licenses.gif"/>
+      <file href="theme/img/logo.png"/>
+      <file href="theme/img/logo_responsive.png"/>
+      <file href="theme/img/menu_closed.svg"/>
+      <file href="theme/img/menu_open.svg"/>
+      <file href="theme/img/menu_open_color.svg"/>
+      <file href="theme/img/search.svg"/>
+      <file href="theme/img/switch.svg"/>
+      <file href="theme/img/switch_white.svg"/>
+      <file href="theme/img/teacher_hat.svg"/>
+      <file href="theme/screenshot.png"/>
+      <file href="theme/style.css"/>
+      <file href="theme/style.js"/>
+    </resource>
+  </resources>
+</manifest>
